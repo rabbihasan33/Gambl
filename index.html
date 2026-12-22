@@ -3,6 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- =================================================================== -->
+  <!-- [STEP 1] আপনার ওয়েবসাইট ভেরিফিকেশন META TAG ঠিক নিচে পেস্ট করুন      -->
+  <!-- উদাহরণ: <meta name="verification" content="<meta name="mnd-ver" content="azu8u1uoaooisfheuume5q" />" />        -->
+  <!-- =================================================================== -->
+
+
   <title>NEXUSPLAY — Elite Casino, Live Sports &amp; Provably Fair Gaming</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,9 +41,8 @@
       color: var(--text-main);
       line-height: 1.6;
       overflow-x: hidden;
-      padding-bottom: 76px;
-      background-image: 
-        radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      padding-bottom: 80px;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px);
       background-size: 28px 28px;
     }
 
@@ -79,6 +85,37 @@
       background: linear-gradient(135deg, var(--gold-1) 0%, var(--gold-2) 55%, var(--gold-3) 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
+    }
+
+    /* Ad Slot Container Styling */
+    .ad-slot-box {
+      width: 100%;
+      margin: 22px auto;
+      padding: 14px;
+      text-align: center;
+      background: rgba(16, 23, 40, 0.52);
+      border: 1px dashed rgba(255, 255, 255, 0.14);
+      border-radius: 16px;
+      overflow-x: auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 95px;
+    }
+    .ad-label {
+      display: block;
+      font-size: 10px;
+      color: #64748b;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+    .ad-placeholder-hint {
+      font-size: 12px;
+      color: #475569;
+      font-style: italic;
     }
 
     /* Scroll Reveal */
@@ -149,7 +186,7 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(5, 7, 13, 0.82);
+      background: rgba(5, 7, 13, 0.85);
       backdrop-filter: blur(20px);
       border-bottom: 1px solid var(--border-subtle);
       padding: 13px 0;
@@ -277,12 +314,6 @@
       font-weight: 700;
     }
 
-<meta name="ppck-ver" content="47158b74e3f16ca15628f1d2a6876157" />
-
-<meta name="mnd-ver" content="azu8u1uoaooisfheuume5q" />
-
-
-
     /* Premium Tactile Buttons */
     .btn {
       position: relative;
@@ -344,7 +375,7 @@
     }
 
     /* Hero Section */
-    .hero { padding: 54px 0 46px; }
+    .hero { padding: 52px 0 44px; }
     .hero-grid {
       display: grid;
       grid-template-columns: 1.12fr 0.88fr;
@@ -395,7 +426,7 @@
     .stat-num { font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700; }
     .stat-lbl { font-size: 12px; color: var(--text-muted); }
 
-    /* Hero Right: Real-Time Canvas Crash Terminal */
+    /* Hero Right: Live Animated Canvas Crash Terminal */
     .terminal-card {
       background: linear-gradient(160deg, rgba(20, 28, 49, 0.95) 0%, rgba(9, 13, 24, 0.98) 100%);
       border: 1px solid var(--border-gold);
@@ -454,11 +485,7 @@
       overflow: hidden;
       margin-bottom: 16px;
     }
-    #crashCanvas {
-      width: 100%;
-      height: 100%;
-      display: block;
-    }
+    #crashCanvas { width: 100%; height: 100%; display: block; }
     .canvas-overlay {
       position: absolute;
       inset: 0;
@@ -506,13 +533,13 @@
     .q-item:hover { border-color: var(--gold-2); background: rgba(245, 185, 34, 0.07); }
     .q-item span { color: var(--gold-1); font-size: 11px; font-weight: 800; }
 
-    /* Studios Trust Marquee */
+    /* Studios Strip */
     .studios-bar {
       border-top: 1px solid var(--border-subtle);
       border-bottom: 1px solid var(--border-subtle);
       background: rgba(11, 16, 27, 0.5);
       padding: 18px 0;
-      margin: 20px 0 10px;
+      margin: 10px 0;
     }
     .studios-flex {
       display: flex;
@@ -533,14 +560,14 @@
     .studio-name:hover { color: var(--gold-1); opacity: 1; }
 
     /* Sections */
-    .section { padding: 56px 0; }
+    .section { padding: 48px 0; }
     .section-header {
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
       flex-wrap: wrap;
       gap: 18px;
-      margin-bottom: 28px;
+      margin-bottom: 26px;
     }
     .section-kicker {
       color: var(--gold-2);
@@ -559,7 +586,7 @@
       gap: 10px;
       overflow-x: auto;
       padding-bottom: 6px;
-      margin-bottom: 26px;
+      margin-bottom: 24px;
       scrollbar-width: none;
     }
     .filter-tabs::-webkit-scrollbar { display: none; }
@@ -582,7 +609,7 @@
       border-color: transparent;
     }
 
-    /* Game Cards with Custom SVG Art */
+    /* Game Cards with SVG Art */
     .games-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -756,7 +783,7 @@
     .odd-btn strong { font-family: 'Space Grotesk', monospace; color: var(--emerald-1); }
     .odd-btn:hover { background: rgba(0, 255, 136, 0.12); border-color: var(--emerald-1); }
 
-    /* VIP Loyalty Ranks (Non-Bonus) */
+    /* VIP Loyalty Ranks */
     .vip-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -767,7 +794,6 @@
       border: 1px solid var(--border-subtle);
       border-radius: 20px;
       padding: 28px 24px;
-      position: relative;
       transition: 0.25s;
     }
     .tier-card.featured {
@@ -914,7 +940,7 @@
     footer {
       background: #030408;
       border-top: 1px solid var(--border-subtle);
-      margin-top: 70px;
+      margin-top: 50px;
       padding: 55px 0 30px;
     }
     .footer-grid {
@@ -1152,6 +1178,19 @@
     </div>
   </div>
 
+  <!-- =================================================================== -->
+  <!-- [STEP 2] AD SLOT 1: TOP BANNER (728x90 Desktop / 320x50 Mobile)     -->
+  <!-- =================================================================== -->
+  <div class="container">
+    <div class="ad-slot-box">
+      <span class="ad-label">Sponsored Advertisement</span>
+      
+      <!-- আপনার 728x90 বা 320x50 ব্যানার অ্যাড কোড ঠিক এই লাইনের নিচে পেস্ট করুন -->
+      <span class="ad-placeholder-hint">[ Ad Slot 1: Paste Your Top Banner Ad Code Here ]</span>
+
+    </div>
+  </div>
+
   <!-- Full Game Lobby -->
   <section class="section reveal" id="lobby">
     <div class="container">
@@ -1160,7 +1199,7 @@
           <span class="section-kicker">Instant Play Lobby</span>
           <h2>Featured <span class="text-gold">Casino &amp; Arcade</span> Titles</h2>
         </div>
-        <a href="#" class="btn btn-glass btn-sm offer-link">Open Full Lobby (4,500+)</a>
+        <a href="#" class="btn btn-glass btn-sm direct-ad-link">Open Full Lobby (4,500+)</a>
       </div>
 
       <div class="filter-tabs">
@@ -1173,7 +1212,7 @@
       </div>
 
       <div class="games-grid">
-        <!-- Game 1: Aviator -->
+        <!-- Game 1 -->
         <div class="game-card" data-category="crash" data-title="crash aviator x">
           <div class="game-cover c-1">
             <svg class="game-svg-bg" viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
@@ -1190,7 +1229,7 @@
           </div>
         </div>
 
-        <!-- Game 2: Olympus -->
+        <!-- Game 2 -->
         <div class="game-card" data-category="slots" data-title="olympus megaways">
           <div class="game-cover c-2">
             <svg class="game-svg-bg" viewBox="0 0 24 24" fill="currentColor"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
@@ -1207,7 +1246,7 @@
           </div>
         </div>
 
-        <!-- Game 3: Roulette -->
+        <!-- Game 3 -->
         <div class="game-card" data-category="live" data-title="lightning roulette">
           <div class="game-cover c-3">
             <svg class="game-svg-bg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="5"/><line x1="12" y1="2" x2="12" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
@@ -1224,7 +1263,7 @@
           </div>
         </div>
 
-        <!-- Game 4: Blackjack -->
+        <!-- Game 4 -->
         <div class="game-card" data-category="table" data-title="royal vip blackjack">
           <div class="game-cover c-4">
             <svg class="game-svg-bg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L6 10l6 12 6-12-6-8z"/></svg>
@@ -1241,7 +1280,7 @@
           </div>
         </div>
 
-        <!-- Game 5: Mines -->
+        <!-- Game 5 -->
         <div class="game-card" data-category="crash" data-title="turbo mines pro">
           <div class="game-cover c-5">
             <svg class="game-svg-bg" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12l4 6-10 13L2 9z"/></svg>
@@ -1258,7 +1297,7 @@
           </div>
         </div>
 
-        <!-- Game 6: Slots -->
+        <!-- Game 6 -->
         <div class="game-card" data-category="slots" data-title="sweet sugar rush">
           <div class="game-cover c-6">
             <svg class="game-svg-bg" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8" stroke="#000" stroke-width="2"/></svg>
@@ -1275,7 +1314,7 @@
           </div>
         </div>
 
-        <!-- Game 7: Baccarat -->
+        <!-- Game 7 -->
         <div class="game-card" data-category="live" data-title="speed baccarat live">
           <div class="game-cover c-7">
             <svg class="game-svg-bg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="12" height="16" rx="2"/><rect x="9" y="2" width="12" height="16" rx="2"/></svg>
@@ -1292,7 +1331,7 @@
           </div>
         </div>
 
-        <!-- Game 8: Sportsbook -->
+        <!-- Game 8 -->
         <div class="game-card" data-category="sports" data-title="global sportsbook cricket football">
           <div class="game-cover c-8">
             <svg class="game-svg-bg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
@@ -1320,7 +1359,7 @@
           <span class="section-kicker">In-Play Markets</span>
           <h2>Live <span class="text-gold">Sports &amp; Esports</span> Odds</h2>
         </div>
-        <a href="#" class="btn btn-glass btn-sm offer-link">All Live Matches</a>
+        <a href="#" class="btn btn-glass btn-sm direct-ad-link">All Live Matches</a>
       </div>
 
       <div class="sports-grid">
@@ -1378,7 +1417,7 @@
     </div>
   </section>
 
-  <!-- VIP Loyalty Tiers (No Welcome Bonus) -->
+  <!-- VIP Loyalty Tiers -->
   <section class="section reveal" id="vip">
     <div class="container">
       <div class="section-header">
@@ -1424,6 +1463,19 @@
       </div>
     </div>
   </section>
+
+  <!-- =================================================================== -->
+  <!-- [STEP 3] AD SLOT 2: MID-PAGE NATIVE BANNER বা 300x250 AD            -->
+  <!-- =================================================================== -->
+  <div class="container">
+    <div class="ad-slot-box">
+      <span class="ad-label">Recommended Partners</span>
+      
+      <!-- আপনার Native Banner বা 300x250 অ্যাড কোড ঠিক এই লাইনের নিচে পেস্ট করুন -->
+      <span class="ad-placeholder-hint">[ Ad Slot 2: Paste Your Native Banner or 300x250 Ad Code Here ]</span>
+
+    </div>
+  </div>
 
   <!-- Live Leaderboard Table -->
   <section class="section reveal" id="winners">
@@ -1553,6 +1605,19 @@
     </div>
   </section>
 
+  <!-- =================================================================== -->
+  <!-- [STEP 4] AD SLOT 3: FOOTER BANNER AD                                -->
+  <!-- =================================================================== -->
+  <div class="container">
+    <div class="ad-slot-box">
+      <span class="ad-label">Advertisement</span>
+      
+      <!-- আপনার ফুটার ব্যানার অ্যাড কোড ঠিক এই লাইনের নিচে পেস্ট করুন -->
+      <span class="ad-placeholder-hint">[ Ad Slot 3: Paste Your Bottom Banner Ad Code Here ]</span>
+
+    </div>
+  </div>
+
   <!-- Enterprise Footer -->
   <footer>
     <div class="container">
@@ -1618,13 +1683,26 @@
   </div>
 
   <script>
-    // ==============================================================
-    // আপনার অ্যাফিলিয়েট/অফার লিংকটি এখানে বসান
-    // ==============================================================
-    const AFFILIATE_LINK = "https://your-affiliate-offer-link.com";
+    // =====================================================================
+    // [STEP 5] আপনার CPA অফার লিংক এবং অ্যাড Direct Link এখানে বসান
+    // =====================================================================
+    const AFFILIATE_LINK = "https://your-cpa-offer-link.com";
+    
+    // চাইলে নিচে আপনার Ad Network-এর Direct Link বসাতে পারেন।
+    // ফাঁকা রাখলে বা না পাল্টালে অটোমেটিক উপরের CPA অফার লিংকই কাজ করবে।
+    const DIRECT_AD_LINK = ""; 
 
+    // সব মূল বাটন ও গেমে CPA অফার লিংক সেট করা
     document.querySelectorAll('.offer-link').forEach(el => {
       el.setAttribute('href', AFFILIATE_LINK);
+      el.setAttribute('target', '_blank');
+      el.setAttribute('rel', 'noopener noreferrer');
+    });
+
+    // সেকেন্ডারি বাটনে Direct Ad Link সেট করা
+    const finalDirectUrl = DIRECT_AD_LINK.trim() !== "" ? DIRECT_AD_LINK : AFFILIATE_LINK;
+    document.querySelectorAll('.direct-ad-link').forEach(el => {
+      el.setAttribute('href', finalDirectUrl);
       el.setAttribute('target', '_blank');
       el.setAttribute('rel', 'noopener noreferrer');
     });
@@ -1668,7 +1746,7 @@
 
     let mult = 1.00;
     let targetCrash = 8.40;
-    let roundState = 'running'; // 'running' | 'crashed'
+    let roundState = 'running';
     let pauseCounter = 0;
 
     function resizeCanvas() {
@@ -1685,7 +1763,6 @@
       const h = canvas.height / window.devicePixelRatio;
       ctx.clearRect(0, 0, w, h);
 
-      // Subtle Grid
       ctx.strokeStyle = 'rgba(255,255,255,0.04)';
       ctx.lineWidth = 1;
       for (let x = 0; x < w; x += 36) {
@@ -1699,7 +1776,6 @@
       const endX = 24 + progress * (w - 50);
       const endY = h - 22 - Math.pow(progress, 1.35) * (h - 48);
 
-      // Glow Area under curve
       const grad = ctx.createLinearGradient(0, endY, 0, h);
       grad.addColorStop(0, roundState === 'crashed' ? 'rgba(245, 185, 34, 0.25)' : 'rgba(0, 255, 136, 0.25)');
       grad.addColorStop(1, 'rgba(0, 0, 0, 0)');
@@ -1712,7 +1788,6 @@
       ctx.fillStyle = grad;
       ctx.fill();
 
-      // Main Glowing Curve
       ctx.beginPath();
       ctx.moveTo(20, h - 20);
       ctx.quadraticCurveTo(endX * 0.6, h - 20, endX, endY);
@@ -1723,7 +1798,6 @@
       ctx.stroke();
       ctx.shadowBlur = 0;
 
-      // Tip Dot
       ctx.beginPath();
       ctx.arc(endX, endY, 5.5, 0, Math.PI * 2);
       ctx.fillStyle = '#fff';
@@ -1743,7 +1817,6 @@
           statusEl.innerText = 'ROUND FINISHED • NEXT STARTING';
           statusEl.style.color = '#f5b922';
 
-          // Push to history strip
           const chip = document.createElement('span');
           chip.className = 'mult-chip ' + (mult >= 10 ? 'mega' : 'high');
           chip.innerText = mult.toFixed(2) + 'x';
@@ -1817,5 +1890,11 @@
     }, { threshold: 0.1 });
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
   </script>
+
+  <!-- =================================================================== -->
+  <!-- [STEP 6] আপনার POPUNDER বা SOCIAL BAR অ্যাড স্ক্রিপ্ট ঠিক নিচে বসান   -->
+  <!-- =================================================================== -->
+
+
 </body>
 </html>
